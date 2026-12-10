@@ -1,6 +1,6 @@
 {
   "name": "govhub-core",
-  "description": "Skills específicas do GovHub BR: guia de implementação de pipelines (Airflow + dbt + Postgres), identidade visual oficial, diagramas técnicos (arquitetura, schemas, raias, pipeline), relatório de prestação de contas a partir do git e páginas especiais das publicações do gov-hub.io. (5 skills)",
+  "description": "Skills específicas do GovHub BR: guia de implementação de pipelines (Airflow + dbt + Postgres), identidade visual oficial, diagramas técnicos (arquitetura, schemas, raias, pipeline), relatório de prestação de contas a partir do git e páginas especiais das publicações do gov-hub.io. (6 skills)",
   "author": {
     "name": "GovHub BR / lablivre",
     "url": "https://github.com/GovHub-br"
@@ -20,6 +20,7 @@
   "skills": [
     "./accountability-report",
     "./govhub-diagramas",
+    "./govhub-govbr-ds",
     "./govhub-pipeline-guide",
     "./govhub-post-especial",
     "./govhub-visual-identity"
